@@ -74,4 +74,46 @@
       showToast(`Downloading ${label}...`);
     });
   });
+
+  // Sync only the Latest Release cards (v2.3+); keep pre-downloaded local mirror cards untouched
+  const LATEST_RELEASE_API = 'https://api.github.com/repos/nafijrahaman/EspZero/releases/latest';
+  fetch(LATEST_RELEASE_API, { headers: { Accept: 'application/vnd.github+json' } })
+    .then((res) => (res.ok ? res.json() : null))
+    .then((rel) => {
+      if (!rel || !Array.isArray(rel.assets)) return;
+      const tag = rel.tag_name ? `v${String(rel.tag_name).replace(/^v/i, '')}` : 'v2.3';
+      const binAsset = rel.assets.find((a) => a.name && a.name.toLowerCase().endsWith('.bin'));
+      const apkAsset = rel.assets.find((a) => a.name && a.name.toLowerCase().endsWith('.apk'));
+
+      if (binAsset && binAsset.browser_download_url) {
+        document.querySelectorAll('[data-latest-asset="bin"]').forEach((el) => {
+          el.setAttribute('href', binAsset.browser_download_url);
+          el.setAttribute('download', binAsset.name);
+        });
+        const kb = Math.round((binAsset.size || 0) / 1024);
+        document.querySelectorAll('[data-bin-meta]').forEach((el) => {
+          el.textContent = `Latest Release · ${kb} KB · ${tag}`;
+        });
+        document.querySelectorAll('[data-bin-size-label]').forEach((el) => {
+          el.textContent = `${tag} · ${kb} KB`;
+        });
+      }
+
+      if (apkAsset && apkAsset.browser_download_url) {
+        document.querySelectorAll('[data-latest-asset="apk"]').forEach((el) => {
+          el.setAttribute('href', apkAsset.browser_download_url);
+          el.setAttribute('download', apkAsset.name);
+        });
+        const kb = Math.round((apkAsset.size || 0) / 1024);
+        document.querySelectorAll('[data-apk-meta]').forEach((el) => {
+          el.textContent = `Latest Release · ${kb} KB · ${tag}`;
+        });
+        document.querySelectorAll('[data-apk-size-label]').forEach((el) => {
+          el.textContent = `${tag} · ${kb} KB`;
+        });
+      }
+    })
+    .catch(() => {
+      // Static v2.3 release URLs remain active as fallback
+    });
 })();

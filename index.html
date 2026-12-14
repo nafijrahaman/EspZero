@@ -82,7 +82,7 @@
         <div class="hero-copy">
           <div class="eyebrow-pill">
             <span class="status-dot" aria-hidden="true"></span>
-            <span>Production Release v1.0 &middot; ESP8266 Smart Home</span>
+            <span>Latest Release v2.3 &middot; ESP8266 Smart Home</span>
           </div>
 
           <h1 class="hero-title">
@@ -93,13 +93,14 @@
             <strong>EspZero</strong> turns standard 4-channel room appliances into an instant, resilient smart-home system. Physical wall switches, an offline local Wi-Fi portal, and the Android companion app stay effortlessly in sync—even when the internet goes down.
           </p>
 
-          <!-- Primary Instant Download Buttons -->
+          <!-- Primary Instant Download Buttons (Latest v2.3 Direct) -->
           <div class="hero-cta-group" aria-label="Quick downloads">
             <a
-              href="esp8266_smart_home.ino.bin"
+              href="https://github.com/nafijrahaman/EspZero/releases/download/2.3/esp8266_smart_home.ino.bin"
               download="esp8266_smart_home.ino.bin"
               class="btn btn-lg btn-accent download-trigger"
-              data-file-label="Firmware Binary (esp8266_smart_home.ino.bin)"
+              data-latest-asset="bin"
+              data-file-label="Latest v2.3 Firmware (esp8266_smart_home.ino.bin)"
             >
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="4" y="4" width="16" height="16" rx="2"/>
@@ -109,15 +110,16 @@
               </svg>
               <span class="btn-stack">
                 <span class="btn-main-text">Download Firmware (.bin)</span>
-                <span class="btn-sub-text">Flash File &middot; 650 KB &middot; v1.0</span>
+                <span class="btn-sub-text" data-bin-meta>Latest Release &middot; v2.3 Direct</span>
               </span>
             </a>
 
             <a
-              href="EspZero-latest.apk"
+              href="https://github.com/nafijrahaman/EspZero/releases/download/2.3/EspZero-latest.apk"
               download="EspZero-latest.apk"
               class="btn btn-lg btn-glass download-trigger"
-              data-file-label="Android Companion App (EspZero-latest.apk)"
+              data-latest-asset="apk"
+              data-file-label="Latest v2.3 Android App (EspZero-latest.apk)"
             >
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
@@ -125,7 +127,7 @@
               </svg>
               <span class="btn-stack">
                 <span class="btn-main-text">Download Android App (.apk)</span>
-                <span class="btn-sub-text">Mobile App &middot; 189 KB &middot; Latest</span>
+                <span class="btn-sub-text" data-apk-meta>Latest Release &middot; v2.3 Direct</span>
               </span>
             </a>
           </div>
@@ -235,120 +237,220 @@
           <span class="section-kicker">Instant Downloads</span>
           <h2 class="section-title">Everything You Need to Flash &amp; Control</h2>
           <p class="section-desc">
-            Two ready-to-use release packages—tap either button to download immediately. No registration or extra steps required.
+            Choose the <strong>Latest Release (v2.3 Direct)</strong> or download from our <strong>Pre-Downloaded Server Mirror</strong>. Tap any card to download instantly.
           </p>
         </div>
 
-        <div class="download-grid">
-          <!-- Card 1: Firmware .bin -->
-          <article class="glass-card download-card download-card-primary">
-            <div class="card-badge-row">
-              <span class="chip chip-emerald">Step 1 &middot; Flash File</span>
-              <span class="mono-meta">v1.0 &middot; 650 KB</span>
-            </div>
+        <!-- Group 1: Direct Latest Release v2.3 Cards -->
+        <div class="download-group">
+          <div class="download-group-header">
+            <span class="chip chip-violet">Latest Release &middot; v2.3 Direct</span>
+            <span class="group-subtitle">Direct high-speed release downloads</span>
+          </div>
 
-            <div class="download-card-head">
-              <div class="icon-box icon-box-emerald" aria-hidden="true">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="4" y="4" width="16" height="16" rx="2"/>
-                  <rect x="9" y="9" width="6" height="6"/>
-                  <path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/>
-                  <path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/>
+          <div class="download-grid">
+            <!-- New Card 1: v2.3 Firmware .bin -->
+            <article class="glass-card download-card download-card-primary">
+              <div class="card-badge-row">
+                <span class="chip chip-emerald">v2.3 Latest &middot; Flash File</span>
+                <span class="mono-meta" data-bin-size-label>Direct Release</span>
+              </div>
+
+              <div class="download-card-head">
+                <div class="icon-box icon-box-emerald" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="2"/>
+                    <rect x="9" y="9" width="6" height="6"/>
+                    <path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/>
+                    <path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>EspZero Firmware v2.3</h3>
+                  <p class="file-name mono-meta">esp8266_smart_home.ino.bin</p>
+                </div>
+              </div>
+
+              <p class="card-body-text">
+                Latest v2.3 production firmware image ready to flash directly onto your ESP8266 (NodeMCU V3 / ESP-12F, 4MB Flash) controller board.
+              </p>
+
+              <a
+                href="https://github.com/nafijrahaman/EspZero/releases/download/2.3/esp8266_smart_home.ino.bin"
+                download="esp8266_smart_home.ino.bin"
+                class="btn btn-full btn-accent download-trigger"
+                data-latest-asset="bin"
+                data-file-label="Latest v2.3 Firmware (esp8266_smart_home.ino.bin)"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
                 </svg>
+                <span>Download v2.3 Firmware (.bin)</span>
+              </a>
+            </article>
+
+            <!-- New Card 2: v2.3 Android App .apk -->
+            <article class="glass-card download-card download-card-secondary">
+              <div class="card-badge-row">
+                <span class="chip chip-sky">v2.3 Latest &middot; Mobile App</span>
+                <span class="mono-meta" data-apk-size-label>Direct Release</span>
               </div>
-              <div>
-                <h3>EspZero Firmware Image</h3>
-                <p class="file-name mono-meta">esp8266_smart_home.ino.bin</p>
+
+              <div class="download-card-head">
+                <div class="icon-box icon-box-sky" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                    <line x1="12" y1="18" x2="12.01" y2="18"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>EspZero Android App v2.3</h3>
+                  <p class="file-name mono-meta">EspZero-latest.apk</p>
+                </div>
               </div>
-            </div>
 
-            <p class="card-body-text">
-              Pre-compiled production firmware image ready to flash directly onto your ESP8266 (NodeMCU V3 / ESP-12F, 4MB Flash) controller board.
-            </p>
+              <p class="card-body-text">
+                Latest v2.3 Android companion app for instant 4-switch control, countdown timers, room names, and live ESP8266 status.
+              </p>
 
-            <ul class="check-list">
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>4-channel relay control with safe boot &amp; state memory</span>
-              </li>
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Built-in local setup Wi-Fi portal &amp; nearby Wi-Fi scanner</span>
-              </li>
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Saved router profiles with automatic rollback protection</span>
-              </li>
-            </ul>
-
-            <a
-              href="esp8266_smart_home.ino.bin"
-              download="esp8266_smart_home.ino.bin"
-              class="btn btn-full btn-accent download-trigger"
-              data-file-label="Firmware Binary (esp8266_smart_home.ino.bin)"
-            >
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                <polyline points="7 10 12 15 17 10"/>
-                <line x1="12" y1="15" x2="12" y2="3"/>
-              </svg>
-              <span>Tap to Download Firmware (.bin)</span>
-            </a>
-          </article>
-
-          <!-- Card 2: Android App .apk -->
-          <article class="glass-card download-card download-card-secondary">
-            <div class="card-badge-row">
-              <span class="chip chip-sky">Step 2 &middot; Mobile App</span>
-              <span class="mono-meta">Android &middot; 189 KB</span>
-            </div>
-
-            <div class="download-card-head">
-              <div class="icon-box icon-box-sky" aria-hidden="true">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
-                  <line x1="12" y1="18" x2="12.01" y2="18"/>
+              <a
+                href="https://github.com/nafijrahaman/EspZero/releases/download/2.3/EspZero-latest.apk"
+                download="EspZero-latest.apk"
+                class="btn btn-full btn-sky download-trigger"
+                data-latest-asset="apk"
+                data-file-label="Latest v2.3 Android App (EspZero-latest.apk)"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
                 </svg>
+                <span>Download v2.3 Android App (.apk)</span>
+              </a>
+            </article>
+          </div>
+        </div>
+
+        <!-- Group 2: Pre-Downloaded Local Server Mirror Cards (Existing Files) -->
+        <div class="download-group download-group-mirror">
+          <div class="download-group-header">
+            <span class="chip chip-glass">Pre-Downloaded Mirror</span>
+            <span class="group-subtitle">Served directly from this website</span>
+          </div>
+
+          <div class="download-grid">
+            <!-- Existing Card 1: Pre-downloaded Firmware .bin -->
+            <article class="glass-card download-card download-card-primary">
+              <div class="card-badge-row">
+                <span class="chip chip-emerald">Step 1 &middot; Flash File</span>
+                <span class="mono-meta">Local Copy &middot; 650 KB</span>
               </div>
-              <div>
-                <h3>EspZero Android App</h3>
-                <p class="file-name mono-meta">EspZero-latest.apk</p>
+
+              <div class="download-card-head">
+                <div class="icon-box icon-box-emerald" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="4" width="16" height="16" rx="2"/>
+                    <rect x="9" y="9" width="6" height="6"/>
+                    <path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/>
+                    <path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>EspZero Firmware Image</h3>
+                  <p class="file-name mono-meta">esp8266_smart_home.ino.bin</p>
+                </div>
               </div>
-            </div>
 
-            <p class="card-body-text">
-              Lightweight Android companion application designed for fast, everyday control of your EspZero rooms, timers, switch modes, and device status.
-            </p>
+              <p class="card-body-text">
+                Pre-downloaded firmware binary hosted directly alongside this portal for instant zero-redirect flashing on ESP8266 boards.
+              </p>
 
-            <ul class="check-list">
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Instant tap-to-toggle control for all 4 appliances</span>
-              </li>
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Live device status, room names, and countdown timers</span>
-              </li>
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span>Configure wall-switch modes &amp; Wi-Fi settings effortlessly</span>
-              </li>
-            </ul>
+              <ul class="check-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>4-channel relay control with safe boot &amp; state memory</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Built-in local setup Wi-Fi portal &amp; nearby Wi-Fi scanner</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Saved router profiles with automatic rollback protection</span>
+                </li>
+              </ul>
 
-            <a
-              href="EspZero-latest.apk"
-              download="EspZero-latest.apk"
-              class="btn btn-full btn-sky download-trigger"
-              data-file-label="Android Companion App (EspZero-latest.apk)"
-            >
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                <polyline points="7 10 12 15 17 10"/>
-                <line x1="12" y1="15" x2="12" y2="3"/>
-              </svg>
-              <span>Tap to Download App (.apk)</span>
-            </a>
-          </article>
+              <a
+                href="esp8266_smart_home.ino.bin"
+                download="esp8266_smart_home.ino.bin"
+                class="btn btn-full btn-glass-emerald download-trigger"
+                data-file-label="Pre-downloaded Firmware (esp8266_smart_home.ino.bin)"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span>Tap to Download Local Firmware (.bin)</span>
+              </a>
+            </article>
+
+            <!-- Existing Card 2: Pre-downloaded Android App .apk -->
+            <article class="glass-card download-card download-card-secondary">
+              <div class="card-badge-row">
+                <span class="chip chip-sky">Step 2 &middot; Mobile App</span>
+                <span class="mono-meta">Local Copy &middot; 246 KB</span>
+              </div>
+
+              <div class="download-card-head">
+                <div class="icon-box icon-box-sky" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                    <line x1="12" y1="18" x2="12.01" y2="18"/>
+                  </svg>
+                </div>
+                <div>
+                  <h3>EspZero Android App</h3>
+                  <p class="file-name mono-meta">EspZero-latest.apk</p>
+                </div>
+              </div>
+
+              <p class="card-body-text">
+                Pre-downloaded Android APK hosted directly on this server for fast offline-ready installation on any Android phone.
+              </p>
+
+              <ul class="check-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Instant tap-to-toggle control for all 4 appliances</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Live device status, room names, and countdown timers</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Configure wall-switch modes &amp; Wi-Fi settings effortlessly</span>
+                </li>
+              </ul>
+
+              <a
+                href="EspZero-latest.apk"
+                download="EspZero-latest.apk"
+                class="btn btn-full btn-glass-sky download-trigger"
+                data-file-label="Pre-downloaded Android App (EspZero-latest.apk)"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span>Tap to Download Local App (.apk)</span>
+              </a>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -531,8 +633,10 @@
         <span>Created by <strong>Nafij Rahaman</strong></span>
       </div>
       <div class="footer-links">
-        <a href="esp8266_smart_home.ino.bin" download="esp8266_smart_home.ino.bin" class="download-trigger" data-file-label="Firmware Binary (esp8266_smart_home.ino.bin)">Firmware (.bin)</a>
-        <a href="EspZero-latest.apk" download="EspZero-latest.apk" class="download-trigger" data-file-label="Android Companion App (EspZero-latest.apk)">Android App (.apk)</a>
+        <a href="https://github.com/nafijrahaman/EspZero/releases/download/2.3/esp8266_smart_home.ino.bin" download="esp8266_smart_home.ino.bin" class="download-trigger" data-latest-asset="bin" data-file-label="Latest v2.3 Firmware (esp8266_smart_home.ino.bin)">v2.3 Firmware (.bin)</a>
+        <a href="https://github.com/nafijrahaman/EspZero/releases/download/2.3/EspZero-latest.apk" download="EspZero-latest.apk" class="download-trigger" data-latest-asset="apk" data-file-label="Latest v2.3 Android App (EspZero-latest.apk)">v2.3 App (.apk)</a>
+        <a href="esp8266_smart_home.ino.bin" download="esp8266_smart_home.ino.bin" class="download-trigger" data-file-label="Pre-downloaded Firmware (esp8266_smart_home.ino.bin)">Local Mirror (.bin)</a>
+        <a href="EspZero-latest.apk" download="EspZero-latest.apk" class="download-trigger" data-file-label="Pre-downloaded Android App (EspZero-latest.apk)">Local Mirror (.apk)</a>
         <a href="#how-it-works">Setup Guide</a>
         <a href="#about">Author</a>
       </div>
